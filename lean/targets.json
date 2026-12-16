@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234557-6D17-DivisorCountsOfIrreduciblePolynomialValuesHaveAConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe5ab35164a1a4ed2183c76d9008118c7991c8d38ceb8c4c01d1c3aa3173995e",
+      "source": {
+        "revision": "b676cffa765710a00f3df50e468595cd15ed040c",
+        "path": "README.md",
+        "sha256": "2380d08d9d452008fc6d0ddb7b769950ce2918656aa5e34da95e14dd47fc87db",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, printed page 216 (PDF page 22), equation (43) and its surrounding paragraphs on divisor counts of polynomial values.",
+        "prior_credit": "Paul Erdős proposed the asymptotic and earlier established the upper bound of the expected order. Johannes G. van der Corput proved the lower bound. Christopher Hooley established a quadratic asymptotic, and James McKee studied the leading coefficient for irreducible quadratics. Terence Tao gives the explicit square-plus-one example. Kostadinka Lapkova gives an asymptotic and an explicit upper bound for a specified class of monic quadratics."
+      },
+      "reading": {
+        "en": {
+          "statement": "For real $X$, write $S_f(X)=\\sum_{1\\le n\\le X,\\, f(n)>0}\\tau(f(n))$, with the sum over natural numbers. For a positive natural number $m$, let $\\tau(m)$ count its positive divisors. The finitely many nonpositive values of $f(n)$ are omitted.\n\nDoes every polynomial satisfying the assumptions admit a real constant $c_f>0$ for which the following limit holds?\n\n$\\lim_{X\\to+\\infty}\\frac{S_f(X)}{X\\log X}=c_f.$",
+          "title": "Asymptotic Sum of Divisor Counts of Irreducible Polynomial Values (Erdős Problem 975)",
+          "value": "This formulation makes the leading-term question precise for each irreducible integer polynomial with eventually positive values. It represents the existence of a positive limit for the normalized divisor sum, which is stronger than upper and lower bounds of the same order."
+        },
+        "zh": {
+          "statement": "对实数 $X$，记 $S_f(X)=\\sum_{1\\le n\\le X,\\, f(n)>0}\\tau(f(n))$，其中求和指标为自然数。对正自然数 $m$，记 $\\tau(m)$ 为它的正约数个数。求和略去有限个非正的 $f(n)$。\n\n是否对每个满足假设的多项式，都存在实常数 $c_f>0$，使得下列极限成立？\n\n$\\lim_{X\\to+\\infty}\\frac{S_f(X)}{X\\log X}=c_f.$",
+          "title": "不可约多项式取值的约数个数之和的渐近公式（Erdős 第 975 题）",
+          "value": "这一形式化逐个处理取值最终为正的整系数不可约多项式，明确要求归一化的约数个数之和有正极限。该要求强于证明和式具有同一数量级的上下界。"
+        }
+      }
+    }
+  }
 }
